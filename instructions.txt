@@ -1,0 +1,9 @@
+
+Claude-a necə yükləməli?
+
+1. Kompüterinizdə azerbaijani-humanizer adlı bir qovluq yaradın.
+2. Yuxarıdakı mətni kopyalayıb həmin qovluğun içinə SKILL.md adı ilə yadda saxlayın (faylın uzantısı .txt deyil, .md olmalıdır).
+3. Qovluğu ZIP formatında sıxışdırın (azerbaijani-humanizer.zip).
+4. Claude-da Customize > Skills > + > Upload a skill bölməsinə daxil olub həmin ZIP faylını yükləyin.
+Bundan sonra Claude-a hər hansı bir mətn yazdıranda avtomatik olaraq bu qaydaları işə salacaq.
+Bu bacarığa sizin öz yazı üslubunuzu (məsələn, daha rəsmi, yumoristik və ya texniki) əlavə etməyimi istəyirsinizsə, öz yazdığınız 1-2 nümunə mətni bura yapışdıra bilərsiniz; mən onları analiz edib SKILL.md faylına xüsusi bölmə kimi əlavə edərəm.
